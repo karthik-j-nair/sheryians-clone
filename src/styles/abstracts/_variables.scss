@@ -1,0 +1,29 @@
+:root {
+  /* Spacing */
+  --container-padding: 8rem;
+  --section-padding-y: 6rem;
+  --section-min-padding-y: 2rem;
+
+  /* Colors */
+  --color-bg: #0d0d0d;
+  --color-text: #ffffff;
+
+  /* Font */
+  --font-primary: 'Inter', sans-serif;
+  
+}
+
+// this is varibale main focus on CARRESECTION .JSX
+$bg: #0d0d0d;
+$card-bg: #1a1a1a;
+$border: #2a2a2a;
+$white: #ffffff;
+$muted: #888888;
+$accent: #ff4d00;
+$pink: #d63faa;
+$green: #7bbf42;
+
+$font-main: 'Inter', sans-serif;
+
+$radius-card: 16px;
+$radius-panel: 24px;

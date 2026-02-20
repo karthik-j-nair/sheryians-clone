@@ -1,0 +1,254 @@
+ @import "../styles/abstracts/_variables.scss";
+
+// ─── SECTION ───────────────────────────────────────────────────────────────
+.career {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    min-height: 100vh;
+    background-color: $bg;
+    padding: var(--section-min-padding-y);
+    font-family: $font-main;
+    color: $white;
+    box-sizing: border-box;
+    background-color: rgb(30, 26, 26);
+    border-radius: calc($radius-card*2) ;
+
+    // ── LEFT ──────────────────────────────────────────────────────────────
+    &__left {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    // Stats row
+    &__stats {
+        display: flex;
+        gap: 16px;
+        flex: 1;
+    }
+
+    &__stat-card {
+        flex: 1;
+        background: $card-bg;
+        border: 1px solid $border;
+        border-radius: $radius-card;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    &__stat-header {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        h2 {
+            font-size: clamp(1.4rem, 2.5vw, 2rem);
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin: 0;
+        }
+    }
+
+    &__yt-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 32px;
+        height: 22px;
+        background: #ff0000;
+        border-radius: 6px;
+        font-size: 0.65rem;
+        color: $white;
+        flex-shrink: 0;
+    }
+
+    &__star-icon {
+        font-size: 1.4rem;
+        color: #f5c518;
+        line-height: 1;
+    }
+
+    &__stat-label {
+        font-size: 0.78rem;
+        color: $muted;
+        margin: 0;
+    }
+
+    &__stat-desc {
+        font-size: 0.82rem;
+        color: #cccccc;
+        line-height: 1.5;
+        margin: 0;
+    }
+
+    // CTA block
+    &__cta {
+        background: $card-bg;
+        border: 1px solid $border;
+        border-radius: $radius-card;
+        padding: 24px 20px;
+        flex: 1;
+
+        h1 {
+            font-size: clamp(1.6rem, 3vw, 2.4rem);
+            font-weight: 900;
+            line-height: 1.2;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+    }
+
+    &__cta-line {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    // Stacked avatars
+    &__avatars {
+        display: flex;
+        align-items: center;
+
+        img {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 2px solid $bg;
+            margin-left: -10px;
+            object-fit: cover;
+
+            &:first-child {
+                margin-left: 0;
+            }
+        }
+    }
+
+    // Arrow button inside headline
+    &__arrow-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 6px 20px;
+        border: 2px solid $accent;
+        border-radius: 999px;
+        background: transparent;
+        color: $white;
+        font-size: 1.1rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: background 0.25s, color 0.25s;
+
+        &:hover {
+            background: $accent;
+            color: $white;
+        }
+    }
+
+    // ── RIGHT – VIDEO PANEL ────────────────────────────────────────────────
+    &__right {
+        flex: 1;
+        display: flex;
+    }
+
+    &__video-panel {
+        position: relative;
+        width: 100%;
+        border-radius: $radius-panel;
+        overflow: hidden;
+        background: #111;
+        display: flex;
+        flex-direction: column;
+        min-height: 460px;
+    }
+
+    &__video-top {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        right: 16px;
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        z-index: 2;
+    }
+
+    &__start-btn {
+        background: $pink;
+        color: $white;
+        border: none;
+        border-radius: 14px;
+        padding: 10px 16px;
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.2;
+        cursor: pointer;
+        white-space: nowrap;
+
+        &:hover {
+            filter: brightness(1.1);
+        }
+    }
+
+    &__brand-tag {
+        background: $green;
+        border-radius: 14px;
+        padding: 10px 16px;
+        display: flex;
+        flex-direction: column;
+        font-size: 1rem;
+        font-weight: 800;
+        color: #1a3a00;
+        line-height: 1.2;
+    }
+
+    &__video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: 1;
+    }
+
+    &__video-bottom {
+        position: absolute;
+        bottom: 16px;
+        left: 16px;
+        z-index: 2;
+    }
+
+    &__contact-btn {
+        background: rgba(30, 20, 10, 0.85);
+        backdrop-filter: blur(8px);
+        color: $accent;
+        border: 1px solid rgba(255, 77, 0, 0.4);
+        border-radius: 999px;
+        padding: 10px 22px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.25s, border-color 0.25s;
+
+        &:hover {
+            background: rgba(255, 77, 0, 0.15);
+            border-color: $accent;
+        }
+    }
+
+    // ── RESPONSIVE ────────────────────────────────────────────────────────
+    @media (max-width: 768px) {
+        flex-direction: column;
+
+        &__video-panel {
+            min-height: 340px;
+        }
+    }
+}
